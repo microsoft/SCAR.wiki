@@ -2,8 +2,6 @@
 
 This topic will cover the process of adding STIG Exeptions to NodeData in SCAR.
 
-## Create a Git Branch
-
 ---
 
 ### Determine Existing STIG Exceptions
